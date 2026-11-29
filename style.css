@@ -829,6 +829,7 @@ button {
     overflow: hidden
 }
 
+
 .preview-content>span,
 .thunder-ui>span,
 preview-content2>span {
@@ -879,6 +880,29 @@ preview-content2>span {
     /* border: 2px dashed #ff6200; */
     /* border-radius: 50%; */
     /* transform: rotate(-22deg) */
+}
+@media (max-width: 600px) {
+  .preview-content2 {
+    min-height: 200px;
+    padding: 16px;
+  }
+
+  .preview-content2 strong {
+    position: relative;
+    z-index: 1;
+    font-size: clamp(20px, 7vw, 30px);
+  }
+
+  .preview-route2 {
+    right: 2%;
+    bottom: 5%;
+    width: 38%;
+    max-height: 55%;
+  }
+
+  .preview-route2 img {
+    max-height: 110px;
+  }
 }
 
 .preview-index {
@@ -1264,6 +1288,31 @@ preview-content2>span {
     opacity: 0;
     pointer-events: none;
     transition: .25s
+}
+.preview-content2 {
+  position: relative;
+  overflow: hidden;
+  min-height: 220px;
+  padding: 20px;
+}
+
+.preview-route2 {
+  position: absolute;
+  right: 4%;
+  bottom: 8%;
+  width: min(42%, 220px);
+  max-height: 75%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.preview-route2 img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 180px;
+  object-fit: contain;
 }
 
 .toast.show {
