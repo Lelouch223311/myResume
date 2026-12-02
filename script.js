@@ -11,7 +11,6 @@
     menuButton?.setAttribute('aria-expanded', 'false');
   }));
 
-  // Reveal sections as they enter the viewport
   const revealItems = document.querySelectorAll('.section-label, .about-layout, .about-facts, .skills-heading, .skill-group, .principle-card, .projects-heading, .project-card, .portfolio-note, .process-heading, .process-steps article, .contact-layout, .contact-bottom');
   revealItems.forEach(item => item.classList.add('reveal'));
   if ('IntersectionObserver' in window) {
@@ -24,7 +23,6 @@
     revealItems.forEach(item => observer.observe(item));
   } else revealItems.forEach(item => item.classList.add('visible'));
 
-  // Project category filters
   const filters = document.querySelectorAll('.project-filter');
   const projects = document.querySelectorAll('.project-card');
   filters.forEach(filter => filter.addEventListener('click', () => {
@@ -34,8 +32,7 @@
       project.classList.toggle('is-hidden', !visible);
     });
   }));
-
-  // Copy the portfolio email address
+//! убрал пока email,просто пусть будет тут.
   const copyButton = document.querySelector('.copy-email');
   copyButton?.addEventListener('click', async () => {
     const email = copyButton.dataset.email;
@@ -47,7 +44,7 @@
     }
   });
 
-  // Pointer glow is decorative and disabled for touch/reduced motion
+
   const glow = document.querySelector('.cursor-glow');
   if (glow && matchMedia('(pointer:fine)').matches && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
     window.addEventListener('pointermove', event => {
