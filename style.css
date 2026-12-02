@@ -828,11 +828,19 @@ button {
     color: #4f69fb;
     overflow: hidden
 }
+.preview-content3 {
+    position: relative;
+    height: calc(100% - 23px);
+    padding: 20px 20px;
+    background: linear-gradient(130deg, #e5e9e0, #c9d4ca);
+    color: #999898;
+    overflow: hidden
+}
 
 
 .preview-content>span,
 .thunder-ui>span,
-preview-content2>span {
+preview-content2>span,preview-content3>span {
     font: 6px var(--mono);
     letter-spacing: .14em
 }
@@ -853,7 +861,14 @@ preview-content2>span {
     font: 700 clamp(22px, 3vw, 39px)/.95 var(--display);
     letter-spacing: -.04em;
 }
-
+.preview-content3 strong {
+    display: block;
+    position: relative;
+    z-index: 1;
+    margin-top: 14px;
+    font: 700 clamp(22px, 3vw, 39px)/.95 var(--display);
+    letter-spacing: -.04em;
+}
 .preview-content>b {
     position: absolute;
     right: 20px;
@@ -892,6 +907,18 @@ preview-content2>span {
     z-index: 1;
     font-size: clamp(20px, 7vw, 30px);
   }
+
+    .preview-content3 {
+    min-height: 200px;
+    padding: 16px;
+  }
+
+  .preview-content3 strong {
+    position: relative;
+    z-index: 1;
+    font-size: clamp(20px, 7vw, 30px);
+  }
+
 
   .preview-route2 {
     right: 2%;
@@ -1306,19 +1333,27 @@ preview-content2>span {
   align-items: center;
   justify-content: center;
 }
-
 .preview-route2 img {
   display: block;
   width: 100%;
   height: auto;
-  max-height: 180px;
+  /* max-height: 180px; */
+  /* max-width: none; */
   object-fit: contain;
 }
+
 
 .toast.show {
     transform: none;
     opacity: 1
 }
+
+.imgSamolet {
+  width: 300px;       
+  height: 200px;      
+  object-fit: cover;
+}
+
 
 .reveal {
     opacity: 0;
