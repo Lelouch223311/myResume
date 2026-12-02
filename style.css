@@ -725,12 +725,14 @@ button {
     overflow: hidden;
     padding: 25px
 }
+
 .project-preview img {
-  width: 100%;
-  height: 135%;
-  object-fit: cover;
-  display: block;
+    width: 100%;
+    height: 135%;
+    object-fit: cover;
+    display: block;
 }
+
 .preview-north {
     background: #dbe1d7
 }
@@ -806,6 +808,7 @@ button {
     font: 6px var(--mono);
     color: #7e817a
 }
+
 .preview-bar2 span {
     margin-left: 9px;
     font: 6px var(--mono);
@@ -820,6 +823,7 @@ button {
     color: #22322c;
     overflow: hidden
 }
+
 .preview-content2 {
     position: relative;
     height: calc(100% - 23px);
@@ -828,6 +832,7 @@ button {
     color: #4f69fb;
     overflow: hidden
 }
+
 .preview-content3 {
     position: relative;
     height: calc(100% - 23px);
@@ -840,7 +845,8 @@ button {
 
 .preview-content>span,
 .thunder-ui>span,
-preview-content2>span,preview-content3>span {
+preview-content2>span,
+preview-content3>span {
     font: 6px var(--mono);
     letter-spacing: .14em
 }
@@ -853,6 +859,7 @@ preview-content2>span,preview-content3>span {
     font: 700 clamp(22px, 3vw, 39px)/.95 var(--display);
     letter-spacing: -.04em
 }
+
 .preview-content2 strong {
     display: block;
     position: relative;
@@ -861,6 +868,7 @@ preview-content2>span,preview-content3>span {
     font: 700 clamp(22px, 3vw, 39px)/.95 var(--display);
     letter-spacing: -.04em;
 }
+
 .preview-content3 strong {
     display: block;
     position: relative;
@@ -869,6 +877,7 @@ preview-content2>span,preview-content3>span {
     font: 700 clamp(22px, 3vw, 39px)/.95 var(--display);
     letter-spacing: -.04em;
 }
+
 .preview-content>b {
     position: absolute;
     right: 20px;
@@ -886,6 +895,7 @@ preview-content2>span,preview-content3>span {
     border-radius: 50%;
     transform: rotate(-22deg)
 }
+
 .preview-route2 {
     position: absolute;
     right: -4%;
@@ -896,40 +906,41 @@ preview-content2>span,preview-content3>span {
     /* border-radius: 50%; */
     /* transform: rotate(-22deg) */
 }
-@media (max-width: 600px) {
-  .preview-content2 {
-    min-height: 200px;
-    padding: 16px;
-  }
 
-  .preview-content2 strong {
-    position: relative;
-    z-index: 1;
-    font-size: clamp(20px, 7vw, 30px);
-  }
+@media (max-width: 600px) {
+    .preview-content2 {
+        min-height: 200px;
+        padding: 16px;
+    }
+
+    .preview-content2 strong {
+        position: relative;
+        z-index: 1;
+        font-size: clamp(20px, 7vw, 30px);
+    }
 
     .preview-content3 {
-    min-height: 200px;
-    padding: 16px;
-  }
+        min-height: 200px;
+        padding: 16px;
+    }
 
-  .preview-content3 strong {
-    position: relative;
-    z-index: 1;
-    font-size: clamp(20px, 7vw, 30px);
-  }
+    .preview-content3 strong {
+        position: relative;
+        z-index: 1;
+        font-size: clamp(20px, 7vw, 30px);
+    }
 
 
-  .preview-route2 {
-    right: 2%;
-    bottom: 5%;
-    width: 38%;
-    max-height: 55%;
-  }
+    .preview-route2 {
+        right: 2%;
+        bottom: 5%;
+        width: 38%;
+        max-height: 55%;
+    }
 
-  .preview-route2 img {
-    max-height: 110px;
-  }
+    .preview-route2 img {
+        max-height: 110px;
+    }
 }
 
 .preview-index {
@@ -996,7 +1007,7 @@ preview-content2>span,preview-content3>span {
 }
 
 .preview-thunder {
-  background: #ded4c7;
+    background: #ded4c7;
 }
 
 .thunder-ui {
@@ -1020,6 +1031,7 @@ preview-content2>span,preview-content3>span {
     font-style: normal;
     color: #1cdb0e
 }
+
 /*! на подумать */
 /* .thunder-shape {
     position: absolute;
@@ -1316,30 +1328,32 @@ preview-content2>span,preview-content3>span {
     pointer-events: none;
     transition: .25s
 }
+
 .preview-content2 {
-  position: relative;
-  overflow: hidden;
-  min-height: 220px;
-  padding: 20px;
+    position: relative;
+    overflow: hidden;
+    min-height: 220px;
+    padding: 20px;
 }
 
 .preview-route2 {
-  position: absolute;
-  right: 4%;
-  bottom: 8%;
-  width: min(42%, 220px);
-  max-height: 75%;
-  display: flex;
-  align-items: center;
-  justify-content: center;
+    position: absolute;
+    right: 4%;
+    bottom: 8%;
+    width: min(42%, 220px);
+    max-height: 75%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
+
 .preview-route2 img {
-  display: block;
-  width: 100%;
-  height: auto;
-  /* max-height: 180px; */
-  /* max-width: none; */
-  object-fit: contain;
+    display: block;
+    width: 100%;
+    height: auto;
+    /* max-height: 180px; */
+    /* max-width: none; */
+    object-fit: contain;
 }
 
 
@@ -1349,9 +1363,9 @@ preview-content2>span,preview-content3>span {
 }
 
 .imgSamolet {
-  width: 300px;       
-  height: 200px;      
-  object-fit: cover;
+    width: 300px;
+    height: 200px;
+    object-fit: cover;
 }
 
 
@@ -1619,5 +1633,24 @@ preview-content2>span,preview-content3>span {
 
     .cursor-glow {
         display: none
+    }
+}
+
+.project-card.reveal {
+    opacity: 0;
+    transform: translateY(24px);
+    transition: opacity 600ms ease, transform 600ms ease;
+}
+
+.project-card.reveal.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .project-card.reveal {
+        opacity: 1;
+        transform: none;
+        transition: none;
     }
 }

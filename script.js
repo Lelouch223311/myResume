@@ -32,7 +32,7 @@
       project.classList.toggle('is-hidden', !visible);
     });
   }));
-//! убрал пока email,просто пусть будет тут.
+  //! убрал пока email,просто пусть будет тут.
   const copyButton = document.querySelector('.copy-email');
   copyButton?.addEventListener('click', async () => {
     const email = copyButton.dataset.email;
@@ -65,4 +65,23 @@
     clearTimeout(toastTimer);
     toastTimer = setTimeout(() => toast.classList.remove('show'), 3000);
   }
+});
+
+const cards = document.querySelectorAll(".project-card");
+
+const cardObserver = new IntersectionObserver(
+  (entries) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("is-visible");
+        cardObserver.unobserve(entry.target);
+      }
+    });
+  },
+  { threshold: 0.15 }
+);
+
+cards.forEach((card) => {
+  card.classList.add("reveal");
+  cardObserver.observe(card);
 });
